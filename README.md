@@ -5,7 +5,7 @@ An end-to-end Excel analytics project that turns raw, messy sales data from a be
 > ⚠️ **Note:** The data in this project is **synthetic**. All companies, customers, sales reps and figures were generated for a portfolio exercise. Data-quality problems were planted in the raw data on purpose, to practise real-world cleaning.
 
 <p align="center">
-  <img src="image./dashboard.png" alt="Ghana Beverage Distribution Dashboard" width="100%">
+  <img src="images/dashboard.png" alt="Ghana Beverage Distribution Dashboard" width="100%">
 </p>
 
 ---
@@ -77,7 +77,7 @@ I profiled every column on the **entire dataset** before changing anything, and 
 **Result:** 9,547 → **9,471** clean rows, 12 reps, 46 customers, 18 products, with every key matching its lookup table.
 
 <p align="center">
-  <img src="image./power-query-steps.png" alt="Power Query Applied Steps" width="100%">
+  <img src="images/power-query-steps.png" alt="Power Query Applied Steps" width="100%">
 </p>
 
 ---
@@ -89,7 +89,7 @@ I profiled every column on the **entire dataset** before changing anything, and 
 - **Relationships:** Sales → Products / Customers / Calendar · Customers → Regions · Targets → Regions / Calendar · Inventory → Products / Calendar
 
 <p align="center">
-  <img src="image./data-model.png" alt="Power Pivot Data Model" width="100%">
+  <img src="images/data-model.png" alt="Power Pivot Data Model" width="100%">
 </p>
 
 ---
@@ -169,7 +169,7 @@ Choose a customer from a drop-down list and the sheet returns their details, per
 - Dates entered with **DATE()** to avoid day/month mix-ups across regional settings
 
 <p align="center">
-  <img src="image./customer-lookup.png" alt="Customer Lookup Tool" width="100%">
+  <img src="images/customer-lookup.png" alt="Customer Lookup Tool" width="100%">
 </p>
 
 ---
